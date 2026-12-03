@@ -1,0 +1,32 @@
+  ▲ Next.js 14.2.3
+
+   Creating an optimized production build ...
+Browserslist: browsers data (caniuse-lite) is 9 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+   Generating static pages (0/7) ...
+   Generating static pages (1/7) 
+   Generating static pages (3/7) 
+   Generating static pages (5/7) 
+ ✓ Generating static pages (7/7)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    65.4 kB         192 kB
+├ ○ /_not-found                          875 B            88 kB
+├ ƒ /api/contributions                   0 B                0 B
+├ ○ /icon.svg                            0 B                0 B
+└ ○ /lab                                 3.72 kB         130 kB
++ First Load JS shared by all            87.2 kB
+  ├ chunks/23-e464749da7425c28.js        31.6 kB
+  ├ chunks/fd9d1056-412c59b791a861c3.js  53.6 kB
+  └ other shared chunks (total)          1.91 kB
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

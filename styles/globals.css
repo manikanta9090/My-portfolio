@@ -1,53 +1,148 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* CSS Variables */
+/* --------------------------------------------------------------------------
+   MJ / Workstation theme tokens
+   Values are space-separated RGB channels so Tailwind opacity modifiers work.
+   -------------------------------------------------------------------------- */
 
-@layer base {
-     :root {
-        --font-grotesk: 'Space Grotesk', sans-serif;
-        --font-sans: 'Inter', sans-serif;
-    }
-    html {
-        scroll-behavior: smooth;
-    }
-    body {
-        font-family: var(--font-sans);
-        background-color: #0B1120;
-        color: #E5E7EB;
-    }
-    h1,
-    h2,
-    h3,
-    h4,
-    h5,
-    h6 {
-        font-family: var(--font-grotesk);
-    }
+:root,
+:root[data-theme='midnight'] {
+  color-scheme: dark;
+  --color-bg-rgb: 7 10 16;
+  --color-surface-rgb: 12 17 25;
+  --color-raised-rgb: 17 23 33;
+  --color-line-rgb: 45 55 70;
+  --color-text-rgb: 232 237 244;
+  --color-muted-rgb: 148 163 184;
+  --color-accent-rgb: 94 234 212;
+  --color-accent-2-rgb: 125 211 252;
+  --color-success-rgb: 74 222 128;
+  --color-danger-rgb: 248 113 113;
+  --color-warning-rgb: 251 191 36;
+  --desktop-glow: 94 234 212;
 }
 
+:root[data-theme='amber'] {
+  color-scheme: dark;
+  --color-bg-rgb: 12 9 6;
+  --color-surface-rgb: 22 16 10;
+  --color-raised-rgb: 30 22 14;
+  --color-line-rgb: 74 55 32;
+  --color-text-rgb: 250 240 222;
+  --color-muted-rgb: 186 164 136;
+  --color-accent-rgb: 245 178 45;
+  --color-accent-2-rgb: 251 191 36;
+  --color-success-rgb: 163 230 53;
+  --color-danger-rgb: 251 113 133;
+  --color-warning-rgb: 253 186 116;
+  --desktop-glow: 245 178 45;
+}
 
-/* Custom Components */
+:root[data-theme='crimson'] {
+  color-scheme: dark;
+  --color-bg-rgb: 12 7 10;
+  --color-surface-rgb: 23 12 18;
+  --color-raised-rgb: 32 16 23;
+  --color-line-rgb: 78 34 48;
+  --color-text-rgb: 251 236 240;
+  --color-muted-rgb: 196 157 170;
+  --color-accent-rgb: 251 113 133;
+  --color-accent-2-rgb: 248 180 183;
+  --color-success-rgb: 134 239 172;
+  --color-danger-rgb: 254 202 202;
+  --color-warning-rgb: 253 186 116;
+  --desktop-glow: 251 113 133;
+}
+
+:root[data-theme='rust'] {
+  color-scheme: dark;
+  --color-bg-rgb: 12 9 8;
+  --color-surface-rgb: 24 17 15;
+  --color-raised-rgb: 33 23 20;
+  --color-line-rgb: 82 51 42;
+  --color-text-rgb: 248 238 232;
+  --color-muted-rgb: 190 158 145;
+  --color-accent-rgb: 224 122 95;
+  --color-accent-2-rgb: 235 168 120;
+  --color-success-rgb: 134 239 172;
+  --color-danger-rgb: 252 165 165;
+  --color-warning-rgb: 253 186 116;
+  --desktop-glow: 224 122 95;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: rgb(var(--color-bg-rgb));
+  }
+
+  body {
+    min-height: 100vh;
+    font-family: var(--font-body), 'Inter', system-ui, sans-serif;
+    background-color: rgb(var(--color-bg-rgb));
+    color: rgb(var(--color-text-rgb));
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display), 'Space Grotesk', sans-serif;
+  }
+
+  ::selection {
+    background-color: rgb(var(--color-accent-rgb) / 0.28);
+    color: rgb(var(--color-text-rgb));
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--color-accent-rgb) / 0.85);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
 
 @layer components {
-    .btn-primary {
-        @apply bg-gradient-to-r from-primary to-secondary text-white px-4 py-2 rounded-md text-sm font-medium flex items-center gap-2 transition-all duration-200 shadow-md;
-    }
-    .btn-primary:hover {
-        @apply scale-105 shadow-lg;
-    }
-    .btn-secondary {
-        @apply border border-text/40 bg-transparent text-text px-4 py-2 rounded-md text-sm font-medium transition-all duration-200;
-    }
-    .btn-secondary:hover {
-        @apply bg-card text-primary scale-105;
-    }
-    .card {
-        @apply bg-[#111827] border border-white/10 rounded-lg p-4 transition-all duration-300;
-    }
-    .card:hover {
-        @apply translate-y-[-4px];
-    }
+  .btn-primary {
+    @apply flex items-center gap-2 rounded-md bg-gradient-to-r from-primary to-secondary px-4 py-2 text-sm font-medium text-background shadow-md transition-all duration-200;
+  }
+
+  .btn-primary:hover {
+    @apply scale-105 shadow-lg;
+  }
+
+  .btn-secondary {
+    @apply flex items-center gap-2 rounded-md border border-line/70 bg-transparent px-4 py-2 text-sm font-medium text-text transition-all duration-200;
+  }
+
+  .btn-secondary:hover {
+    @apply scale-105 border-primary/70 bg-card text-primary;
+  }
+
+  .card {
+    @apply rounded-lg border border-line/50 bg-card p-4 transition-all duration-300;
+  }
+
+  .card:hover {
+    @apply translate-y-[-4px] border-line/80;
+  }
 }

@@ -1,0 +1,423 @@
+{
+  "results": [
+    {
+      "name": "About opens centered on desktop",
+      "pass": true,
+      "detail": "{\"left\":400,\"top\":88,\"w\":640,\"h\":560}"
+    },
+    {
+      "name": "Window drag moves frame",
+      "pass": true,
+      "detail": "{\"left\":540,\"top\":158}"
+    },
+    {
+      "name": "Window rect persists to v2 storage",
+      "pass": true,
+      "detail": "{\"rect\":{\"x\":540,\"y\":158,\"w\":640,\"h\":560},\"viewportWidth\":1440}"
+    },
+    {
+      "name": "Window rect restores after reload",
+      "pass": true,
+      "detail": "{\"left\":540,\"top\":158,\"w\":640,\"h\":560}"
+    },
+    {
+      "name": "Window resize handle grows frame",
+      "pass": true,
+      "detail": "{\"left\":540,\"top\":158,\"w\":760,\"h\":630}"
+    },
+    {
+      "name": "Maximize fills usable desktop area",
+      "pass": true,
+      "detail": "{\"left\":12,\"top\":66,\"w\":1416,\"h\":738}"
+    },
+    {
+      "name": "Maximize restore returns to previous rect",
+      "pass": true,
+      "detail": "{\"left\":540,\"top\":158,\"w\":760,\"h\":630}"
+    },
+    {
+      "name": "Left-edge snap creates half-width window",
+      "pass": true,
+      "detail": "{\"left\":12,\"top\":66,\"w\":702,\"h\":738}"
+    },
+    {
+      "name": "Top-edge snap maximizes window",
+      "pass": true,
+      "detail": "{\"left\":12,\"top\":66,\"w\":1416,\"maximized\":true}"
+    },
+    {
+      "name": "Top snap restore returns to left snap",
+      "pass": true,
+      "detail": "{\"left\":12,\"w\":702}"
+    },
+    {
+      "name": "Keyboard nudges and resizes window",
+      "pass": true,
+      "detail": "{\"keyMoved\":{\"left\":20,\"w\":702},\"keyResized\":{\"left\":20,\"w\":678}}"
+    },
+    {
+      "name": "Keyboard Enter maximizes and restores",
+      "pass": true,
+      "detail": "{\"max\":1416,\"restored\":{\"left\":20,\"w\":678}}"
+    },
+    {
+      "name": "Final window rect persists across reload",
+      "pass": true,
+      "detail": "{\"left\":20,\"top\":66,\"w\":678,\"h\":738}"
+    },
+    {
+      "name": "Minimize hides and dock restores window",
+      "pass": true,
+      "detail": "{\"minimized\":true,\"restored\":true}"
+    },
+    {
+      "name": "Close removes window and dock open state",
+      "pass": true,
+      "detail": "{\"windows\":0,\"dockOpen\":false}"
+    },
+    {
+      "name": "Quote pauses on hover and focus, resumes after",
+      "pass": true,
+      "detail": "{\"normal\":\"Auto · 13s\",\"hover\":\"Paused\",\"away\":\"Auto · 13s\",\"focus\":\"Paused\",\"blur\":\"Auto · 13s\"}"
+    },
+    {
+      "name": "All eleven dock apps open",
+      "pass": true,
+      "detail": "About Me, Experience, Projects, Technical Skills, Achievements, Reading List, Resume, Terminal, Contact, GitHub, LinkedIn"
+    },
+    {
+      "name": "Reopening apps does not duplicate windows",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "name": "Experience content is accurate and clearly labelled",
+      "pass": true,
+      "detail": "Graduate Associate | Brand Executive / Campus Ambassador | Marketing Intern"
+    },
+    {
+      "name": "Skills has six disciplines and no progress bars",
+      "pass": true,
+      "detail": "6 cards, 0 bars: Programming, Frontend, Backend, Databases, Tools, Web3"
+    },
+    {
+      "name": "Achievements show the four verified placements without dates",
+      "pass": true,
+      "detail": "1st place | 12th place | 22nd place | 21st place"
+    },
+    {
+      "name": "Reading list uses verified technical references",
+      "pass": true,
+      "detail": "9 entries"
+    },
+    {
+      "name": "Resume shows placeholder and no PDF links",
+      "pass": true,
+      "detail": "0 PDF links"
+    },
+    {
+      "name": "LinkedIn app links to the verified profile",
+      "pass": true,
+      "detail": "https://www.linkedin.com/in/juttu-manikanta-767462311/"
+    },
+    {
+      "name": "GitHub app has years, eight repos and the Medusa disclosure",
+      "pass": true,
+      "detail": "4 years, 9 repo entries, https://github.com/medusajs/medusa/pull/15573"
+    },
+    {
+      "name": "Contact shows exact email and only two social cards",
+      "pass": true,
+      "detail": "2 cards"
+    },
+    {
+      "name": "Projects show the eight verified repositories",
+      "pass": true,
+      "detail": "MindVault | Agent X | Striver Vault | HAQMS | Centralized Exchange | AI Face Recognition Voting | ChatGPT Clone | Paytm Fintech Wallet"
+    },
+    {
+      "name": "About keeps the exact availability statement",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Agent X case study is verified and team-attributed",
+      "pass": true,
+      "detail": "Agent X / https://github.com/manikanta9090/wemakedevs"
+    },
+    {
+      "name": "HAQMS is framed as an audit and extension, not from-scratch authorship",
+      "pass": true,
+      "detail": "HAQMS"
+    },
+    {
+      "name": "Terminal commands return verified content",
+      "pass": true,
+      "detail": "2307 chars"
+    },
+    {
+      "name": "Terminal history recalls previous command",
+      "pass": true,
+      "detail": "help"
+    },
+    {
+      "name": "Terminal unknown command is friendly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Terminal clear empties output",
+      "pass": true,
+      "detail": "\"\""
+    },
+    {
+      "name": "Tablet home mode avoids auto-open and horizontal overflow",
+      "pass": true,
+      "detail": "{\"windows\":0,\"homeDisplay\":\"block\",\"railsDisplay\":\"none\",\"overflowX\":false,\"width\":1024,\"quickApps\":6}"
+    },
+    {
+      "name": "Tablet window fits the viewport at 1024px",
+      "pass": true,
+      "detail": "{\"left\":82,\"top\":66,\"w\":860,\"h\":610}"
+    },
+    {
+      "name": "Tablet portrait window fits without overflow",
+      "pass": true,
+      "detail": "{\"left\":100,\"top\":88,\"w\":700,\"h\":540}"
+    },
+    {
+      "name": "At 1200px desktop mode returns with About open",
+      "pass": true,
+      "detail": "{\"windows\":1,\"home\":\"none\",\"rail\":\"flex\"}"
+    },
+    {
+      "name": "Mobile home has dashboard, dock, widgets and no overflow",
+      "pass": true,
+      "detail": "{\"width\":390,\"windows\":0,\"homeDisplay\":\"block\",\"quickApps\":6,\"widgets\":5,\"dock\":true,\"overflowX\":false,\"image\":{\"complete\":true,\"width\":111}}"
+    },
+    {
+      "name": "Mobile launcher lists all apps and theme controls",
+      "pass": true,
+      "detail": "{\"open\":true,\"apps\":12,\"themeButtons\":4,\"links\":[\"https://github.com/manikanta9090\",\"https://www.linkedin.com/in/juttu-manikanta-767462311/\"]}"
+    },
+    {
+      "name": "Launcher closes with Escape",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile app opens full screen and hides dock",
+      "pass": true,
+      "detail": "{\"style\":{\"left\":\"0px\",\"top\":\"44px\",\"width\":\"390px\",\"height\":\"800px\"},\"viewport\":{\"w\":390,\"h\":844},\"dock\":false,\"launcher\":false,\"overflowX\":false,\"bodyOverflow\":false}"
+    },
+    {
+      "name": "Mobile closing returns to home and dock",
+      "pass": true,
+      "detail": "{\"windows\":0,\"dock\":true,\"homeDisplay\":\"block\"}"
+    },
+    {
+      "name": "Profile image has a graceful text fallback",
+      "pass": true,
+      "detail": "{\"count\":2,\"text\":\"MJ\",\"images\":0}"
+    },
+    {
+      "name": "Image fallback causes no unexpected console errors",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Profile image returns after unblocking",
+      "pass": true,
+      "detail": "{\"fallbacks\":0,\"image\":{\"complete\":true,\"width\":111}}"
+    },
+    {
+      "name": "Reduced motion pauses quote rotation",
+      "pass": true,
+      "detail": "{\"matches\":true,\"meta\":\"Paused\",\"windows\":1}"
+    },
+    {
+      "name": "No unexpected console errors across the run",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home route responds 200",
+      "pass": true,
+      "detail": "/ -> 200"
+    },
+    {
+      "name": "lab route responds 200",
+      "pass": true,
+      "detail": "/lab -> 200"
+    },
+    {
+      "name": "notFound route responds 404",
+      "pass": true,
+      "detail": "/definitely-not-a-route -> 404"
+    },
+    {
+      "name": "icon route responds 200",
+      "pass": true,
+      "detail": "/icon.svg -> 200"
+    },
+    {
+      "name": "photo route responds 200",
+      "pass": true,
+      "detail": "/images/manikanta-profile.webp -> 200"
+    },
+    {
+      "name": "api route responds 200",
+      "pass": true,
+      "detail": "/api/contributions -> 200"
+    },
+    {
+      "name": "Lab route is noindex",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Profile photo asset is WebP",
+      "pass": true,
+      "detail": "image/webp"
+    },
+    {
+      "name": "Contribution API returns real yearly totals",
+      "pass": true,
+      "detail": "{\"2023\":1,\"2024\":6,\"2025\":118,\"2026\":154}"
+    }
+  ],
+  "apps": {
+    "about": "PROFILE / HYDERABAD, INDIA\nManikanta Juttu\n\nFull-Stack Developer | Blockchain & Backend Engineering Enthusiast\n\nHyderabad, India\n\nGitHub\nLinkedIn\nContact\n\nOpen to full-time opportunities and collaborations.\n\nI am a full-stack developer focused on backend engineering, blockchain systems and AI-powered applications. I completed a B.Tech in Computer Science and Engineering with specialisations in Cybersecurity and Blockchain at Centurion University of Technology and Management, and I build projects that connect clean interfaces to reliable systems.\n\nMy work sits between product and infrastructure: React and Next.js interfaces, Node.js, Express and FastAPI services, PostgreSQL and MongoDB data layers, and on-chain flows built with Stellar, Soroban and Solidity. I care about systems that are understandable, testable and honest about their limits.\n\nTECHNICAL INTERESTS\nBackend architecture and API design\nRetrieval-augmented generation and AI agents\nDistributed systems and data modelling\nBlockchain infrastructure and smart contracts\nCURRENTLY LEARNING\nJava and Spring Boot\nSystem design for backend services\nDistributed systems fundamentals\nDEVELOPMENT PHILOSOPHY\n\nBuild the smallest complete system, verify it end to end, then improve what the evidence points to. Prefer clear boundaries over clever coupling.\n\nEDUCATION\nB.Tech Computer Science and Engineering\n\nCybersecurity & Blockchain\n\nCenturion University of Technology and Management · 2022–2026\n\nEXPLORE VERIFIED PROJECTS\n→\nDrag the title bar to move this window.",
+    "experience": "CAREER / PROFESSIONAL RECORD\nExperience\n\nBusiness, brand and marketing roles are labelled clearly. Software engineering work is documented under Projects.\n\nGraduate Associate\n\nSquare Yards\n\n2026–Present\nProfessional\n\nCurrent professional role at Square Yards.\n\nBusiness-side role; software engineering work is documented under Projects.\n\nBrand Executive / Campus Ambassador\n\nYoung Compete\n\n2025\nBrand\n\nBrand representation and campus engagement.\n\nMarketing Intern\n\nAECC Global\n\n2025\nInternship\n\nMarketing internship.\n\nVIEW ENGINEERING PROJECTS\n→\nLINKEDIN PROFILE",
+    "experienceRoles": [
+      "Graduate Associate",
+      "Brand Executive / Campus Ambassador",
+      "Marketing Intern"
+    ],
+    "experienceCompanies": [
+      "Square Yards",
+      "Current professional role at Square Yards.",
+      "Business-side role; software engineering work is documented under Projects.",
+      "Young Compete",
+      "Brand representation and campus engagement.",
+      "AECC Global",
+      "Marketing internship."
+    ],
+    "skills": "CAPABILITIES / GROUPED BY DISCIPLINE\nTechnical skills\n\nTools and languages used across the projects in this portfolio. No proficiency scores or progress bars.\n\n01\nProgramming\n\nLanguages used across backend services, scripts and smart contracts.\n\nJava\nJavaScript\nTypeScript\nPython\nRust\nSQL\n02\nFrontend\n\nInterface engineering with a focus on responsive product surfaces.\n\nReact\nNext.js\nHTML\nCSS\nTailwind CSS\n03\nBackend\n\nAPIs, services and server-side application logic.\n\nNode.js\nExpress.js\nFastAPI\nRust Axum\n04\nDatabases\n\nRelational, document, embedded and vector data stores.\n\nPostgreSQL\nMongoDB\nMySQL\nSQLite\nFirebase\nSupabase\nFalkorDB\nChromaDB\n05\nTools\n\nDevelopment, testing and delivery workflow.\n\nGit\nGitHub\nDocker\nPostman\nVS Code\nPlaywright\n06\nWeb3\n\nOn-chain application development and wallet flows.\n\nSolidity\nEthereum\nIPFS\nStellar\nSoroban",
+    "skillCategories": [
+      "Programming",
+      "Frontend",
+      "Backend",
+      "Databases",
+      "Tools",
+      "Web3"
+    ],
+    "skillCards": 6,
+    "skillBars": 0,
+    "achievements": "RECOGNITION / VERIFIED PLACEMENTS\nAchievements\n\nHackathon and competition placements. Dates and prize amounts are intentionally omitted because they are not part of the verified record.\n\n01\n1st place\nStellar Web3 Hackathon\n\nFirst place in a Stellar-focused Web3 hackathon.\n\n02\n12th place\nWeMakeDevs Graph Hacks\n\nPlaced 12th with Agent X, a graph-based DeFi risk investigation project.\n\nVIEW AGENT X\n03\n22nd place\nColleseum\n\nPlaced 22nd with a hosteller-focused project.\n\n04\n21st place\nSuperteam\n\nPlaced 21st in a Superteam challenge.",
+    "achievementCards": 4,
+    "placements": [
+      "1st place",
+      "12th place",
+      "22nd place",
+      "21st place"
+    ],
+    "reading": "REFERENCES / 9 ENTRIES\nReading list\n\nOfficial documentation and published technical references used across the projects in this portfolio.\n\n01\nRUST\nThe Rust Programming Language\nSteve Klabnik & Carol Nichols\n\nOwnership, borrowing and the patterns behind reliable Rust services.\n\n02\nSYSTEM DESIGN\nDesigning Data-Intensive Applications\nMartin Kleppmann\n\nStorage engines, replication, partitioning and distributed systems trade-offs.\n\n03\nDATABASES\nPostgreSQL Documentation\nPostgreSQL Global Development Group\n\nReference for schema design, indexing, transactions and query planning.\n\n04\nFRONTEND\nReact Documentation\nMeta\n\nComponent model, state, effects and modern React patterns.\n\n05\nFRONTEND\nNext.js Documentation\nVercel\n\nApp Router, server and client components, rendering and deployment.\n\n06\nBACKEND\nNode.js Documentation\nOpenJS Foundation\n\nRuntime APIs, streams, async behaviour and server-side modules.\n\n07\nSYSTEM DESIGN\nSystem Design Primer\nDonne Martin\n\nA structured reference for scaling, caching, queues and consistency.\n\n08\nWEB3\nSolidity Documentation\nEthereum Foundation\n\nContract language reference, storage model and security considerations.\n\n09\nWEB3\nStellar Developers\nStellar Development Foundation\n\nStellar network, Horizon, Soroban and wallet integration guides.",
+    "readingItems": 9,
+    "readingTitles": [
+      "The Rust Programming Language",
+      "Designing Data-Intensive Applications",
+      "PostgreSQL Documentation",
+      "React Documentation",
+      "Next.js Documentation",
+      "Node.js Documentation",
+      "System Design Primer",
+      "Solidity Documentation",
+      "Stellar Developers"
+    ],
+    "resume": "DOCUMENTS / STATUS\nResume\n\nThe latest verified resume PDF has not been supplied yet. Previous resume files remain in the repository but are intentionally not exposed here until they are updated.\n\nUpdated resume pending\n\nThis viewer will display the latest PDF in-window with a download option once the new file is provided. No outdated document links are shown.\n\nREADY IN THIS PORTFOLIO\nVerified project case studies\nTechnical skills by discipline\nExperience timeline with honest labels\nAchievement placements without invented details\nWAITING ON THE NEW PDF\nLatest resume file\nFinal contact and role preferences\nIn-window PDF preview\nDownload action\nRequest the current resume\nNo outdated PDF links are exposed.",
+    "resumePlaceholder": true,
+    "resumePdfLinks": 0,
+    "linkedin": "PROFESSIONAL PROFILE\nManikanta Juttu\n\nFull-Stack Developer | Blockchain & Backend Engineering Enthusiast\n\nHyderabad, India\n\nMJ\nlinkedin.com/in/juttu-manikanta-767462311/\n\nThe LinkedIn profile is the canonical place for professional background, roles and updates. This window does not scrape or mirror private profile data.\n\nCURRENT ROLE\nGraduate Associate\nSquare Yards · 2026–Present\nEDUCATION\nB.Tech Computer Science and Engineering\nCenturion University of Technology and Management · 2022–2026\nOpen LinkedIn\nOpen to full-time opportunities and collaborations.",
+    "linkedinHref": "https://www.linkedin.com/in/juttu-manikanta-767462311/",
+    "github": "GITHUB.COM/MANIKANTA9090\nGitHub activity\n\nPublic contribution calendar and verified repositories. Counts come from GitHub activity data and are never hardcoded.\n\nProfile\nSELECTED YEAR\n154 contributions\n2026\n2026\n2025\n2024\n2023\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nLess\nMore\n\nData is fetched from the public GitHub contribution calendar. Empty cells can mean no public activity, not missing private work.\n\nVERIFIED REPOSITORIES\nMindVault\nAI / RAG\nAgent X\nGraph / DeFi\nStriver Vault\nWeb3 / Stellar\nHAQMS\nFull-stack / Audit\nCentralized Exchange\nBackend / Fintech\nAI Face Recognition Voting\nFull-stack / ML\nChatGPT Clone\nAI / Full-stack\nPaytm Fintech Wallet\nFintech / Full-stack\nOPEN-SOURCE CONTRIBUTION\nMedusa — GMD currency support\nProposed contribution · PR #15573 · not merged\n\nProposed open-source contribution for GMD currency support, PR #15573. The pull request was closed as a duplicate and was not merged.",
+    "githubYears": 4,
+    "githubRepos": 9,
+    "medusaHref": "https://github.com/medusajs/medusa/pull/15573",
+    "contact": "OPEN CHANNEL\nLet's build something reliable.\n\nOpen to full-time opportunities and collaborations.\n\nEMAIL\njuttumanikanta52@gmail.com\nCopy email\n\nGitHub\n@manikanta9090\nLinkedIn\nJuttu Manikanta\nHyderabad, India\nOPEN MAIL CLIENT",
+    "contactCards": 2,
+    "projects": "VERIFIED WORK / 8 REPOSITORIES\nProject explorer\n\nEngineering work documented in public repositories. Open a project for the problem, stack, contribution and implementation details.\n\nAll\nAI / RAG\nGraph / DeFi\nWeb3 / Stellar\nFull-stack / Audit\nBackend / Fintech\nFull-stack / ML\nAI / Full-stack\nFintech / Full-stack\nAI / RAG\nComplete full-stack implementation\nMindVault\nPersonal knowledge base with source-cited retrieval.\nReact\nTypeScript\nVite\nTailwind CSS\nOPEN CASE STUDY\nGRAPH / DEFI\nHackathon project · 12th place\nAgent X\nAutomated DeFi risk investigation with graph reasoning.\nRust\nAxum\nFalkorDB\nMCP\nOPEN CASE STUDY\nWEB3 / STELLAR\nStellar Testnet application\nStriver Vault\nStellar Testnet wallet with Freighter signing.\nNext.js\nReact\nTypeScript\nTailwind CSS\nOPEN CASE STUDY\nFULL-STACK / AUDIT\nEngineering evaluation project · live demo\nHAQMS\nHospital appointment and queue management, hardened.\nNext.js\nReact\nTailwind CSS\nNode.js\nOPEN CASE STUDY\nBACKEND / FINTECH\nIn progress · backend foundation\nCentralized Exchange\nExchange backend foundations in Bun and PostgreSQL.\nBun\nTypeScript\nExpress.js\nPostgreSQL\nOPEN CASE STUDY\nFULL-STACK / ML\nUniversity project\nAI Face Recognition Voting\nUniversity voting with face-based voter verification.\nReact\nFirebase Auth\nFirestore\nFirebase Storage\nOPEN CASE STUDY\nAI / FULL-STACK\nLive demo · learning-focused build\nChatGPT Clone\nMulti-provider AI chat with persistent history.\nReact\nTailwind CSS\nFramer Motion\nFirebase Auth\nOPEN CASE STUDY\nFINTECH / FULL-STACK\nPersonal full-stack project\nPaytm Fintech Wallet\nWallet flows, P2P transfers and live market data.\nNext.js 14\nTypeScript\nTailwind CSS\nPrisma ORM\nOPEN CASE STUDY",
+    "projectCards": 8,
+    "projectNames": [
+      "MindVault",
+      "Agent X",
+      "Striver Vault",
+      "HAQMS",
+      "Centralized Exchange",
+      "AI Face Recognition Voting",
+      "ChatGPT Clone",
+      "Paytm Fintech Wallet"
+    ]
+  },
+  "consoleErrors": [],
+  "unexpectedConsoleErrors": [],
+  "mobile": {
+    "width": 390,
+    "windows": 0,
+    "homeDisplay": "block",
+    "quickApps": 6,
+    "widgets": 5,
+    "dock": true,
+    "overflowX": false,
+    "image": {
+      "complete": true,
+      "width": 111
+    }
+  },
+  "mobileApp": {
+    "style": {
+      "left": "0px",
+      "top": "44px",
+      "width": "390px",
+      "height": "800px"
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "dock": false,
+    "launcher": false,
+    "overflowX": false,
+    "bodyOverflow": false
+  },
+  "tablet": {
+    "windows": 0,
+    "homeDisplay": "block",
+    "railsDisplay": "none",
+    "overflowX": false,
+    "width": 1024,
+    "quickApps": 6
+  },
+  "boundary": {
+    "windows": 1,
+    "homeDisplay": "none",
+    "railDisplay": "flex",
+    "overflowX": false,
+    "about": {
+      "left": 280,
+      "top": 88,
+      "w": 640,
+      "h": 560,
+      "titlebar": {
+        "x": 281,
+        "y": 89,
+        "w": 638,
+        "h": 38
+      },
+      "maximized": false,
+      "minimized": false,
+      "hidden": "false",
+      "z": 11
+    }
+  }
+}

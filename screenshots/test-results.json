@@ -1,0 +1,315 @@
+{
+  "results": [
+    {
+      "name": "Desktop page loads",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "About window auto-opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "About content visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Availability text exact",
+      "pass": false,
+      "detail": ""
+    },
+    {
+      "name": "Left rail widgets present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Right rail widgets present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Calendar highlights today once",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "GitHub heatmap renders cells",
+      "pass": true,
+      "detail": "730 cells; total 154"
+    },
+    {
+      "name": "Profile image is real WebP",
+      "pass": true,
+      "detail": "{\"complete\":true,\"width\":132,\"height\":99,\"src\":\"http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fmanikanta-profile.webp&w=256&q=75\"}"
+    },
+    {
+      "name": "Dock has 11 apps",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "name": "No horizontal overflow on desktop",
+      "pass": true,
+      "detail": "1440/1440"
+    },
+    {
+      "name": "All four themes apply",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Theme token changes with theme",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Calendar month navigation works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Calendar Today button resets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Quote rotation control works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Projects window opens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Eight verified projects shown",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "name": "Project detail renders",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Project detail has required sections",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Project links are real",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Terminal whoami works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Terminal skills works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Terminal unknown command is friendly",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Terminal clears input after run",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "GitHub year buttons render",
+      "pass": true,
+      "detail": "2026,2025,2024,2023"
+    },
+    {
+      "name": "GitHub year selection updates total",
+      "pass": true,
+      "detail": "154 contributions -> 1 contributions"
+    },
+    {
+      "name": "GitHub calendar renders cells",
+      "pass": true,
+      "detail": "365"
+    },
+    {
+      "name": "GitHub repository links render",
+      "pass": true,
+      "detail": "9"
+    },
+    {
+      "name": "GitHub data loaded without error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Contact email is correct",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Copy email feedback works",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Contact has only GitHub and LinkedIn cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No phone number shown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No console errors on desktop",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile shows home dashboard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile does not auto-open About",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile has dock and quick apps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile renders five widgets",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "name": "Mobile has no horizontal overflow",
+      "pass": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "Mobile profile image loads",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile app opens full screen",
+      "pass": true,
+      "detail": "{\"left\":\"0px\",\"top\":\"44px\",\"width\":\"390px\",\"height\":\"800px\"}"
+    },
+    {
+      "name": "Mobile dock hides while app is open",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile app view has no horizontal overflow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "No console errors across run",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Contribution API responds",
+      "pass": true,
+      "detail": "200, 1461 days"
+    },
+    {
+      "name": "Contribution API totals are sane",
+      "pass": true,
+      "detail": "{\"2023\":1,\"2024\":6,\"2025\":118,\"2026\":154}"
+    }
+  ],
+  "desktop": {
+    "title": "Manikanta Juttu — Full-Stack Developer",
+    "theme": "midnight",
+    "windows": 1,
+    "aboutTitle": "About Me",
+    "aboutRect": {
+      "x": 400,
+      "y": 88,
+      "w": 640,
+      "h": 560
+    },
+    "aboutName": "Manikanta Juttu",
+    "availability": "Open to technical opportunities and collaborations.",
+    "rails": {
+      "quote": true,
+      "reading": true,
+      "focus": true,
+      "calendar": true,
+      "contrib": true
+    },
+    "today": 1,
+    "heatCells": 730,
+    "contribTotal": "154",
+    "image": {
+      "complete": true,
+      "width": 132,
+      "height": 99,
+      "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fmanikanta-profile.webp&w=256&q=75"
+    },
+    "dockItems": 11,
+    "overflowX": false,
+    "scrollWidth": 1440,
+    "innerWidth": 1440
+  },
+  "mobile": {
+    "width": 390,
+    "windows": 0,
+    "homeDisplay": "block",
+    "heroName": "Manikanta Juttu",
+    "availability": "Open to technical opportunities and collaborations.",
+    "dockVisible": true,
+    "quickApps": 6,
+    "widgetCount": 5,
+    "overflowX": false,
+    "scrollWidth": 390,
+    "innerWidth": 390,
+    "aboutAutoOpened": false,
+    "image": {
+      "complete": true,
+      "width": 111,
+      "src": "http://127.0.0.1:3000/_next/image?url=%2Fimages%2Fmanikanta-profile.webp&w=256&q=75"
+    }
+  },
+  "mobileApp": {
+    "windows": 1,
+    "rect": {
+      "x": 0,
+      "y": 44,
+      "w": 390,
+      "h": 800
+    },
+    "computed": {
+      "left": "0px",
+      "top": "44px",
+      "width": "390px",
+      "height": "800px"
+    },
+    "viewport": {
+      "w": 390,
+      "h": 844
+    },
+    "dockPresent": false,
+    "title": "Projects",
+    "overflowX": false
+  },
+  "consoleErrors": []
+}
